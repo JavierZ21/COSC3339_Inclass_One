@@ -13,8 +13,11 @@ branches to simulate merge conflicts.
 import math
 
 # This method contains a bug. In your commit note, state the bug and how you fixed it
+# this was only adding the sides It did not have the right formula
 def calculate_hypotenuse(side_a, side_b):
-    result = side_a + side_b  
+    a_squared = side_a**2
+    b_squared = side_b**2
+    result = math.sqrt(a_squared+ b_squared) 
     return result
 
 # This method contains a bug. In your commit note, state the bug and how you fixed it
