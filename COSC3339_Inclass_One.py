@@ -18,10 +18,11 @@ def calculate_hypotenuse(side_a, side_b):
     return result
 
 # This method contains a bug. In your commit note, state the bug and how you fixed it
+# This only works if there is a comma in between each word. I changed it to be a space instead
 def count_words(sentence):
     if len(sentence) == 0:
         return 0
-    words = sentence.split(',')  
+    words = sentence.split(' ')  
     return len(words)
 
 
